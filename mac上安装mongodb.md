@@ -7,3 +7,6 @@
 > 在shell中执行命令：brew update
 4. 安装MongoDB
 > 在shell中执行命令：brew install mongodb
+5. 创建数据目录（设置读写权限）
+> sudo mkdir -p /data/db
+> sudo chomd -R 777 /data/db
