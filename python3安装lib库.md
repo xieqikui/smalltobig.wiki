@@ -1,8 +1,8 @@
 # python3安装lxml
 mac自带python2，安装python3后，在console上默认显示的python2.通过设置环境变量，可以在console上显示python3.设置如下：
 
-1.首先打开终端
-open ~/.bash_profile
+1.在终端上运行命令：
+pip3 install cssselect
 （打开配置文件）
 
 2.写入python的外部环境变量（本人的版本是3.4）
