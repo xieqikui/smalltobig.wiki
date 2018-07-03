@@ -10,3 +10,6 @@
 > mac下启动tomcat: cd到tomcat的安装路径/usr/local/apache-tomcat-7.0.88/bin，然后执行startup.sh
 
 > eclipse中配置tomcat: https://blog.csdn.net/yerenyuan_pku/article/details/51830104
+5. spring MVC 报错：java.lang.ClassNotFoundException: org.springframework.web.servlet.DispatcherServlet
+> <servlet-class>com.springframework.web.servlet.DispatcherServlet</servlet-class>修改成：
+<servlet-class>com.springframework.web.servlet.DispatcherServlet</servlet-class>
