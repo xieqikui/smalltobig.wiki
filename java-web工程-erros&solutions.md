@@ -21,7 +21,7 @@ tcp4       0      0  127.0.0.1.8005         *.*                    LISTEN
 localhost:bin xiaofeiyu$ netstat -an | grep 8009
 tcp46      0      0  *.8009                 *.*                    LISTEN
 
-或者
+> 或者
 localhost:bin xiaofeiyu$ sudo lsof -i -P | grep -i "listen"
 Password:
 mysqld      88         _mysql   19u  IPv6 0x310d6bce5e46ce65      0t0  TCP *:3306 (LISTEN)
@@ -36,7 +36,7 @@ java      7578           root   46u  IPv6 0x310d6bce63862e65      0t0  TCP *:808
 java      7578           root   47u  IPv6 0x310d6bce638656a5      0t0  TCP *:8009 (LISTEN)
 java      7578           root   52u  IPv6 0x310d6bce63863fa5      0t0  TCP localhost:8005 (LISTEN)
 
-关掉进程：
+> 关掉进程：
 localhost:bin xiaofeiyu$ sudo kill -9 7578
 localhost:bin xiaofeiyu$ sudo lsof -i -P | grep -i "listen"
 mysqld      88         _mysql   19u  IPv6 0x310d6bce5e46ce65      0t0  TCP *:3306 (LISTEN)
