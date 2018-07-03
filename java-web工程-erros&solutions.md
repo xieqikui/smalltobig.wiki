@@ -20,6 +20,7 @@ localhost:bin xiaofeiyu$ netstat -an | grep 8005
 tcp4       0      0  127.0.0.1.8005         *.*                    LISTEN     
 localhost:bin xiaofeiyu$ netstat -an | grep 8009
 tcp46      0      0  *.8009                 *.*                    LISTEN
+
 或者
 localhost:bin xiaofeiyu$ sudo lsof -i -P | grep -i "listen"
 Password:
@@ -34,3 +35,15 @@ cupsd     1740           root    6u  IPv4 0x310d6bce6ae4d20d      0t0  TCP local
 java      7578           root   46u  IPv6 0x310d6bce63862e65      0t0  TCP *:8080 (LISTEN)
 java      7578           root   47u  IPv6 0x310d6bce638656a5      0t0  TCP *:8009 (LISTEN)
 java      7578           root   52u  IPv6 0x310d6bce63863fa5      0t0  TCP localhost:8005 (LISTEN)
+
+关掉进程：
+localhost:bin xiaofeiyu$ sudo kill -9 7578
+localhost:bin xiaofeiyu$ sudo lsof -i -P | grep -i "listen"
+mysqld      88         _mysql   19u  IPv6 0x310d6bce5e46ce65      0t0  TCP *:3306 (LISTEN)
+mysqld      88         _mysql   22u  IPv6 0x310d6bce5e46dfa5      0t0  TCP *:33060 (LISTEN)
+xartstora  178           root    3u  IPv4 0x310d6bce5e25f4cd      0t0  TCP *:61500 (LISTEN)
+xartstora  178           root    4u  IPv6 0x310d6bce5e4707e5      0t0  TCP *:61500 (LISTEN)
+rapportd   371      xiaofeiyu    3u  IPv4 0x310d6bce6ae4ee2d      0t0  TCP *:57535 (LISTEN)
+rapportd   371      xiaofeiyu    4u  IPv6 0x310d6bce63866225      0t0  TCP *:57535 (LISTEN)
+cupsd     1740           root    5u  IPv6 0x310d6bce63865c65      0t0  TCP localhost:631 (LISTEN)
+cupsd     1740           root    6u  IPv4 0x310d6bce6ae4d20d      0t0  TCP localhost:631 (LISTEN)
