@@ -11,5 +11,5 @@
 
 > eclipse中配置tomcat: https://blog.csdn.net/yerenyuan_pku/article/details/51830104
 5. spring MVC 报错：java.lang.ClassNotFoundException: org.springframework.web.servlet.DispatcherServlet
-> <servlet-class>com.springframework.web.servlet.DispatcherServlet</servlet-class>修改成：
+> 在web.xml中，把<servlet-class>com.springframework.web.servlet.DispatcherServlet</servlet-class>修改成：
 <servlet-class>com.springframework.web.servlet.DispatcherServlet</servlet-class>
